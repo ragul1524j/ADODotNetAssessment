@@ -1,0 +1,8 @@
+C:\Infinite_Training\CSharp\Assesment\ADODotNetAssessment\ADOAssesent\bin\Debug\ADOAssesent.exe.config
+C:\Infinite_Training\CSharp\Assesment\ADODotNetAssessment\ADOAssesent\bin\Debug\ADOAssesent.exe
+C:\Infinite_Training\CSharp\Assesment\ADODotNetAssessment\ADOAssesent\bin\Debug\ADOAssesent.pdb
+C:\Infinite_Training\CSharp\Assesment\ADODotNetAssessment\ADOAssesent\obj\Debug\ADOAssesent.csproj.AssemblyReference.cache
+C:\Infinite_Training\CSharp\Assesment\ADODotNetAssessment\ADOAssesent\obj\Debug\ADOAssesent.csproj.CoreCompileInputs.cache
+C:\Infinite_Training\CSharp\Assesment\ADODotNetAssessment\ADOAssesent\obj\Debug\ADOAssesent.exe
+C:\Infinite_Training\CSharp\Assesment\ADODotNetAssessment\ADOAssesent\obj\Debug\ADOAssesent.pdb
+C:\Infinite_Training\CSharp\Assesment\ADODotNetAssessment\ADOAssesent\obj\Debug\ADOAssesent.exe.config

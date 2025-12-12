@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Infinite_Training\\CSharp\\Assesment\\ADODotNetAssessment\\ADOAssesent\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E82F456-7F74-4FD6-95FC-F6EF118D6765}|ADOAssesent.csproj|c:\\infinite_training\\csharp\\assesment\\adodotnetassessment\\adoassesent\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E82F456-7F74-4FD6-95FC-F6EF118D6765}|ADOAssesent.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E82F456-7F74-4FD6-95FC-F6EF118D6765}|ADOAssesent.csproj|c:\\infinite_training\\csharp\\assesment\\adodotnetassessment\\adoassesent\\disconnectedarchitecture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E82F456-7F74-4FD6-95FC-F6EF118D6765}|ADOAssesent.csproj|solutionrelative:disconnectedarchitecture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E82F456-7F74-4FD6-95FC-F6EF118D6765}|ADOAssesent.csproj|c:\\infinite_training\\csharp\\assesment\\adodotnetassessment\\adoassesent\\connectedarchitecture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E82F456-7F74-4FD6-95FC-F6EF118D6765}|ADOAssesent.csproj|solutionrelative:connectedarchitecture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DisconnectedArchitecture.cs",
+              "DocumentMoniker": "C:\\Infinite_Training\\CSharp\\Assesment\\ADODotNetAssessment\\ADOAssesent\\DisconnectedArchitecture.cs",
+              "RelativeDocumentMoniker": "DisconnectedArchitecture.cs",
+              "ToolTip": "C:\\Infinite_Training\\CSharp\\Assesment\\ADODotNetAssessment\\ADOAssesent\\DisconnectedArchitecture.cs*",
+              "RelativeToolTip": "DisconnectedArchitecture.cs*",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAgwJAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T10:11:20.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConnectedArchitecture.cs",
+              "DocumentMoniker": "C:\\Infinite_Training\\CSharp\\Assesment\\ADODotNetAssessment\\ADOAssesent\\ConnectedArchitecture.cs",
+              "RelativeDocumentMoniker": "ConnectedArchitecture.cs",
+              "ToolTip": "C:\\Infinite_Training\\CSharp\\Assesment\\ADODotNetAssessment\\ADOAssesent\\ConnectedArchitecture.cs",
+              "RelativeToolTip": "ConnectedArchitecture.cs",
+              "ViewState": "AgIAAMgAAAAAAAAAAAAAwNYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T09:17:48.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Infinite_Training\\CSharp\\Assesment\\ADODotNetAssessment\\ADOAssesent\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Infinite_Training\\CSharp\\Assesment\\ADODotNetAssessment\\ADOAssesent\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T09:06:17.027Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
